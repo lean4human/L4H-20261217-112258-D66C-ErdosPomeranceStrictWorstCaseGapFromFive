@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-112258-D66C-ErdosPomeranceStrictWorstCaseGapFromFive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6a8fed5f8ad4f92e2a0f69f89099daadc214e97a74c1dea9a3bc3a625242536f",
+      "source": {
+        "revision": "97a64a283b5b1377e53f064f0b10c9b5a659eba7",
+        "path": "README.md",
+        "sha256": "0c95fbb3c4ffe6ae09a6a22cd9a3bc4061f2441e67c99f8189dec8f49a8dc5f2",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), second sentence of the paragraph beginning “In the introduction we remarked”, asserting strict inequality for all integers from five onward.",
+        "prior_credit": "Paul Erdős and Carl Pomerance proposed the strict gap from five onward in their 1980 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number $n\\ge 5$, is there a positive integer $m$ such that $f(n,n)<f(n,m)$?",
+          "title": "A strict worst-case gap for matching distinct multiples",
+          "value": "The target fixes the pointwise threshold in the original conjecture. It asks whether every input from five onward has a starting point requiring a longer matching interval than the start equal to the input."
+        },
+        "zh": {
+          "statement": "对每个满足 $n\\ge 5$ 的自然数 $n$，是否都存在正整数 $m$，使得 $f(n,n)<f(n,m)$？",
+          "title": "互异倍数匹配的最坏起点严格差距猜想",
+          "value": "本命题固定原猜想的逐点门槛。对从五起的每个输入，询问是否存在一个起点，使互异倍数匹配所需的最小区间长度严格大于起点等于输入时的最小长度。"
+        }
+      }
+    }
+  }
 }
